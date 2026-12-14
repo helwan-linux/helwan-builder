@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Hel-Builder
+GenericName=PKGBUILD Generator
+Comment=Generate, check and repair PKGBUILD files for Arch Linux packages
+Exec=hel-builder gui
+Icon=hel-builder
+Terminal=false
+Type=Application
+Categories=Development;Utility;
+Keywords=PKGBUILD;Arch Linux;Package;Development;
+StartupNotify=true

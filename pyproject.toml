@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hel-builder"
+version = "2.0.0"
+description = "Generate, check and repair PKGBUILD files for projects in any language"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+gui = ["PyQt5"]
+
+[project.scripts]
+hel-builder = "hel_builder.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/helwan-linux/helwan-builder"
+
+[tool.setuptools]
+packages = ["hel_builder", "hel_builder.gui"]
+
+[tool.setuptools.package-data]
+"hel_builder.gui" = ["assets/*.png", "*.qss"]
